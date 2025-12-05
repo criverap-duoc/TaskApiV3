@@ -133,21 +133,27 @@ TaskApiV2/
 │       ├── Program.cs
 │       ├── TaskApiV2.csproj
 │       ├── TaskApiV2.sln
-│       └── tasks.json               # Fuente de datos local (JSON)
+│       └── tasks.json
 │
 └── frontend/
     └── taskapp/
         ├── public/
         ├── src/
         │   ├── components/
-        │   │   ├── Header.js / Header.css
-        │   │   ├── TaskForm.js / TaskForm.css
-        │   │   ├── TaskItem.js / TaskItem.css
-        │   │   └── TaskList.js / TaskList.css
+        │   │   ├── Header.js
+        │   │   ├── Header.css
+        │   │   ├── TaskForm.js
+        │   │   ├── TaskForm.css
+        │   │   ├── TaskItem.js
+        │   │   ├── TaskItem.css
+        │   │   ├── TaskList.js
+        │   │   └── TaskList.css
         │   ├── Api.js
-        │   ├── App.js / App.css
+        │   ├── App.js
+        │   ├── App.css
         │   ├── Dark.css
-        │   ├── index.js / index.css
+        │   ├── index.js
+        │   ├── index.css
         │   └── reportWebVitals.js
         ├── package.json
         ├── package-lock.json
