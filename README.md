@@ -119,42 +119,22 @@ http://localhost:3000
 El repositorio está organizado en dos partes principales: backend (API en ASP.NET Core) y frontend (aplicación React).
 
 TaskApiV2/
-│
 ├── backend/
 │   └── TaskApiV2/
-│       ├── Controllers/
-│       │   └── TasksController.cs
-│       ├── Models/
-│       │   └── Task.cs
-│       ├── Services/
-│       │   └── TaskRepository.cs
-│       ├── appsettings.json
-│       ├── appsettings.Development.json
+│       ├── Controllers/ (TasksController.cs)
+│       ├── Models/ (Task.cs)
+│       ├── Services/ (TaskRepository.cs)
 │       ├── Program.cs
-│       ├── TaskApiV2.csproj
-│       ├── TaskApiV2.sln
-│       └── tasks.json
-│
+│       ├── appsettings*.json
+│       ├── tasks.json
+│       └── *.csproj / *.sln
 └── frontend/
     └── taskapp/
         ├── public/
         ├── src/
-        │   ├── components/
-        │   │   ├── Header.js
-        │   │   ├── Header.css
-        │   │   ├── TaskForm.js
-        │   │   ├── TaskForm.css
-        │   │   ├── TaskItem.js
-        │   │   ├── TaskItem.css
-        │   │   ├── TaskList.js
-        │   │   └── TaskList.css
+        │   ├── components/ (Header, TaskForm, TaskItem, TaskList)
         │   ├── Api.js
-        │   ├── App.js
-        │   ├── App.css
-        │   ├── Dark.css
-        │   ├── index.js
-        │   ├── index.css
-        │   └── reportWebVitals.js
-        ├── package.json
-        ├── package-lock.json
-        └── .gitignore
+        │   ├── App.*
+        │   ├── index.*
+        │   └── Dark.css
+        └── package*.json
