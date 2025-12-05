@@ -118,23 +118,28 @@ http://localhost:3000
 
 El repositorio está organizado en dos partes principales: backend (API en ASP.NET Core) y frontend (aplicación React).
 
-TaskApiV2/
-├── backend/
-│   └── TaskApiV2/
-│       ├── Controllers/ (TasksController.cs)
-│       ├── Models/ (Task.cs)
-│       ├── Services/ (TaskRepository.cs)
-│       ├── Program.cs
-│       ├── appsettings*.json
-│       ├── tasks.json
-│       └── *.csproj / *.sln
-└── frontend/
-    └── taskapp/
+📁 TaskApiV2
+│
+├── 🧩 Backend (ASP.NET Core 8 API)
+│   └── TaskApiV2
+│       ├── Controllers/         → Endpoints REST
+│       ├── Models/              → Entidades del dominio (Task)
+│       ├── Services/            → Lógica de acceso a datos (TaskRepository)
+│       ├── Configuration        → appsettings.json
+│       ├── Program.cs           → Configuración de la API
+│       ├── TaskApiV2.csproj
+│       ├── TaskApiV2.sln
+│       └── tasks.json           → Base de datos local en JSON
+│
+└── 🎨 Frontend (React)
+    └── taskapp
         ├── public/
         ├── src/
-        │   ├── components/ (Header, TaskForm, TaskItem, TaskList)
-        │   ├── Api.js
-        │   ├── App.*
-        │   ├── index.*
-        │   └── Dark.css
-        └── package*.json
+        │   ├── components/      → UI modular (Header, TaskForm, TaskItem, TaskList)
+        │   ├── Api.js           → Conexión con la API
+        │   ├── App.js           → App principal
+        │   ├── index.js         → Punto de entrada
+        │   ├── Dark.css         → Modo oscuro
+        │   └── estilos varios
+        ├── package.json
+        └── .gitignore
