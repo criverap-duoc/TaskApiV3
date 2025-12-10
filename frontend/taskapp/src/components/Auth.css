@@ -1,0 +1,97 @@
+/* frontend\taskapp\src\components\Auth.css */
+/* Animación suave */
+.fade-in {
+  animation: fadeIn 0.6s ease-out;
+}
+
+/* Contenedor */
+.auth-container {
+  max-width: 420px;
+  margin: 60px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+body.dark .auth-container {
+  background: #111;
+  box-shadow: 0 3px 6px rgba(255,255,255,0.05);
+}
+
+/* Título */
+.auth-container h2 {
+  margin-bottom: 20px;
+  color: #1f2937;
+}
+
+body.dark .auth-container h2 {
+  color: #d1d5db;
+}
+
+/* Formulario */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.auth-form input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 1rem;
+}
+
+body.dark .auth-form input {
+  background: #222;
+  border: 1px solid #444;
+  color: white;
+}
+
+/* Botón */
+.auth-btn {
+  padding: 12px;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+.auth-btn:hover {
+  background: #1e40af;
+}
+
+/* Mensajes */
+.auth-error {
+  color: #dc2626;
+  font-weight: bold;
+}
+
+.auth-info {
+  color: #2563eb;
+  font-weight: bold;
+}
+
+.auth-lg {
+  padding: 12px;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+.link {
+  padding: 8px;
+  border-radius: 8px;
+  background: #25a2eb;
+  color: white;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}

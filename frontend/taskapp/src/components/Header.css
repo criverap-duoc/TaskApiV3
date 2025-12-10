@@ -37,3 +37,36 @@
 .dark-toggle:hover {
   transform: scale(1.1);
 }
+
+.btn-dark {
+  background: rgba(26, 65, 80, 0.205);
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s ease;
+}
+
+.btn-logout {
+  background: #ff4d4d;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s ease;
+}
+
+.btn {
+  background: #3a3a3a;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: 2px solid #000000;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s ease;
+}

@@ -1,19 +1,34 @@
+// src/components/Header.js
 import "./Header.css";
 
-export default function Header({ darkMode, onToggleDark }) {
+
+export default function Header({ darkMode, onToggleDark, isLogged, onLogout, onNavigate }) {
   return (
     <header className="header">
-      <div className="header-title">Task App V2</div>
+      <div className="left">
+        <h2 className="logo" onClick={() => onNavigate(isLogged ? "tasks" : "login")}>
+          TaskApp
+        </h2>
+      </div>
 
-      <nav className="header-nav">
-        <a href="#">Home</a>
-        <a href="#">Tareas</a>
-        <a href="#">Acerca de</a>
-      </nav>
+      <div className="right">
+        <button onClick={onToggleDark} className="btn-dark">
+          {darkMode ? "☀️" : "🌙"}
+        </button>
 
-      <button className="dark-toggle" onClick={onToggleDark}>
-        {darkMode ? "🌙" : "☀️"}
-      </button>
+        {!isLogged && (
+          <>
+            <button className="btn" onClick={() => onNavigate("login")}>Login</button>
+            <button className="btn" onClick={() => onNavigate("register")}>Registro</button>
+          </>
+        )}
+
+        {isLogged && (
+          <button className="btn-logout" onClick={onLogout}>
+            Cerrar sesión
+          </button>
+        )}
+      </div>
     </header>
   );
 }

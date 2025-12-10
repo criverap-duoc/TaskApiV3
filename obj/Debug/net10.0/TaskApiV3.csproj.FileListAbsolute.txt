@@ -1,0 +1,9 @@
+C:\Users\S45ASP\Projects\TaskApiV3\obj\Debug\net10.0\TaskApiV3.csproj.AssemblyReference.cache
+C:\Users\S45ASP\Projects\TaskApiV3\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\S45ASP\Projects\TaskApiV3\obj\Debug\net10.0\TaskApiV3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\S45ASP\Projects\TaskApiV3\obj\Debug\net10.0\TaskApiV3.AssemblyInfoInputs.cache
+C:\Users\S45ASP\Projects\TaskApiV3\obj\Debug\net10.0\TaskApiV3.AssemblyInfo.cs
+C:\Users\S45ASP\Projects\TaskApiV3\obj\Debug\net10.0\TaskApiV3.csproj.CoreCompileInputs.cache
+C:\Users\S45ASP\Projects\TaskApiV3\obj\Debug\net10.0\TaskApiV3.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\S45ASP\Projects\TaskApiV3\obj\Debug\net10.0\TaskApiV3.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\S45ASP\Projects\TaskApiV3\obj\Debug\net10.0\TaskApiV3.sourcelink.json

@@ -88,11 +88,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\S45ASP\\Projects\\TaskApiV2\\TaskApiV2\\TaskApiV2.csproj",
-      "projectName": "TaskApiV2",
-      "projectPath": "C:\\Users\\S45ASP\\Projects\\TaskApiV2\\TaskApiV2\\TaskApiV2.csproj",
+      "projectUniqueName": "C:\\Users\\S45ASP\\Projects\\TaskApiV3\\TaskApiV3.csproj",
+      "projectName": "TaskApiV3",
+      "projectPath": "C:\\Users\\S45ASP\\Projects\\TaskApiV3\\TaskApiV3.csproj",
       "packagesPath": "C:\\Users\\S45ASP\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\S45ASP\\Projects\\TaskApiV2\\TaskApiV2\\obj\\",
+      "outputPath": "C:\\Users\\S45ASP\\Projects\\TaskApiV3\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\S45ASP\\AppData\\Roaming\\NuGet\\NuGet.Config"
